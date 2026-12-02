@@ -45,9 +45,9 @@ p{margin:0 0 10px}
 #cover .in{position:relative;width:100%;max-width:520px;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:clamp(56px,10vh,100px) 30px clamp(40px,7vh,70px);overflow:hidden}
 .cv-names{width:100%;max-width:400px;position:relative}
 .cv-names .script{font-family:'Mrs Saint Delafield',cursive;font-weight:400;line-height:.95;letter-spacing:0;color:var(--ink)}
-.cv-names .a{font-size:clamp(96px,30vw,140px);text-align:left;margin:0;padding-left:4%}
+.cv-names .a{font-size:clamp(84px,26vw,124px);text-align:left;margin:0;padding-left:4%}
 .cv-names .amp{font-size:clamp(52px,15vw,72px);margin:-8px 0;text-align:center}
-.cv-names .b{font-size:clamp(96px,30vw,140px);text-align:right;margin:0;padding-right:6%}
+.cv-names .b{font-size:clamp(84px,26vw,124px);text-align:right;margin:0;padding-right:6%}
 .to{margin:0 0 14px;font-size:14px;color:var(--brown)}
 /* hero */
 .hero{padding-top:70px}
@@ -90,16 +90,54 @@ form .btn{width:100%;justify-content:center;margin-top:18px}
 .ic svg{width:20px;height:20px}
 .qr{width:150px;height:150px;background:#fff;padding:10px;border-radius:8px;margin:14px auto 0;display:block;image-rendering:pixelated}
 /* nav */
-nav{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:520px;z-index:10;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--ink);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+nav{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:520px;z-index:10;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--ink);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
 nav a{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:52px;justify-content:center;color:#fff;text-decoration:none;font-size:12px;border-radius:10px}
 nav a:focus-visible{outline:2px solid #fff}
 nav svg{width:22px;height:22px}
+.couple-capy{display:block;width:min(230px,62vw);height:auto;margin:6px auto 0;position:relative}
+.bob1{animation:bob 2.4s ease-in-out infinite}.bob2{animation:bob 2.4s 1.2s ease-in-out infinite}.beat{animation:beat 1.6s ease-in-out infinite;transform-origin:150px 44px;transform-box:view-box}
+@keyframes bob{50%{transform:translateY(-3px)}}@keyframes beat{50%{transform:scale(1.15)}}
+.capy-side{display:block;width:120px;height:auto;margin:14px auto 0;position:relative}
+.peek{display:block;width:150px;height:auto;margin:18px auto -60px;position:relative}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
 .reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){#cover,.reveal{transition:none}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.bob1,.bob2,.beat{animation:none}#cover,.reveal{transition:none}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="capy" viewBox="0 0 140 100">
+      <ellipse cx="62" cy="92" rx="52" ry="5" fill="rgba(43,28,16,.18)"/>
+      <rect x="26" y="74" width="12" height="18" rx="6" fill="#6e4528" stroke="#1a1a1a" stroke-width="2.2"/>
+      <rect x="78" y="74" width="12" height="18" rx="6" fill="#6e4528" stroke="#1a1a1a" stroke-width="2.2"/>
+      <path d="M14 66 C 10 38, 40 26, 72 30 C 96 33, 106 48, 104 64 C 102 82, 80 88, 58 88 C 32 88, 16 82, 14 66 Z" fill="#8a5a35" stroke="#1a1a1a" stroke-width="2.4"/>
+      <rect x="36" y="80" width="12" height="13" rx="6" fill="#8a5a35" stroke="#1a1a1a" stroke-width="2.2"/>
+      <rect x="86" y="80" width="12" height="13" rx="6" fill="#8a5a35" stroke="#1a1a1a" stroke-width="2.2"/>
+      <path d="M70 36 C 70 18, 86 10, 106 12 C 124 14, 134 24, 134 38 C 134 52, 124 58, 108 58 C 90 58, 72 54, 70 36 Z" fill="#9a6640" stroke="#1a1a1a" stroke-width="2.4"/>
+      <ellipse cx="84" cy="14" rx="7" ry="6" fill="#6e4528" stroke="#1a1a1a" stroke-width="2.2"/>
+      <path d="M100 30 q4 -4 8 0" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round"/>
+      <ellipse cx="129" cy="33" rx="2.4" ry="3" fill="#1a1a1a"/>
+      <ellipse cx="110" cy="44" rx="7" ry="4" fill="#f2a6a0" opacity=".85"/>
+      <path d="M122 48 q6 3 10 -1" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="songkok" viewBox="0 0 40 20">
+      <path d="M3 18 L6 4 Q20 0 34 4 L37 18 Q20 21 3 18 Z" fill="#1a1a1a"/>
+      <path d="M6 7 Q20 4 34 7" stroke="#c9a24a" stroke-width="1.6" fill="none"/>
+    </symbol>
+    <symbol id="bunga" viewBox="0 0 30 30">
+      <g fill="#fffaf2" stroke="#1a1a1a" stroke-width="1.6">
+        <circle cx="15" cy="7" r="6"/><circle cx="23" cy="13" r="6"/><circle cx="20" cy="22" r="6"/><circle cx="10" cy="22" r="6"/><circle cx="7" cy="13" r="6"/>
+      </g>
+      <circle cx="15" cy="15" r="4" fill="#e9b949" stroke="#1a1a1a" stroke-width="1.4"/>
+    </symbol>
+    <symbol id="yuzu" viewBox="0 0 30 30">
+      <circle cx="15" cy="17" r="11" fill="#f0a23b" stroke="#1a1a1a" stroke-width="2"/>
+      <path d="M15 6 q2 -4 7 -4 q-1 5 -7 4" fill="#7c9a4a" stroke="#1a1a1a" stroke-width="1.6"/>
+      <circle cx="11" cy="14" r="2" fill="#fff" opacity=".6"/>
+    </symbol>
+  </defs>
+</svg>
 
 <div id="cover" class="kraft" role="dialog" aria-label="Muka depan kad jemputan">
   <div class="in">
@@ -116,6 +154,11 @@ nav svg{width:22px;height:22px}
       <p class="script amp" aria-hidden="true">&amp;</p>
       <p class="script b">Alya</p>
     </div>
+      <svg class="couple-capy" viewBox="0 0 300 120" role="img" aria-label="Sepasang capybara pengantin">
+        <g class="bob1"><g transform="translate(0,18)"><use href="#capy" width="140" height="100"/><use href="#songkok" x="86" y="-2" width="30" height="16"/></g></g>
+        <g class="bob2"><g transform="translate(300,18) scale(-1,1)"><use href="#capy" width="140" height="100"/><use href="#bunga" x="78" y="-2" width="20" height="20"/></g></g>
+        <path class="beat" d="M150 34 c-6 -10 -20 -2 -12 8 l12 12 l12 -12 c8 -10 -6 -18 -12 -8z" fill="#e5675f" stroke="#1a1a1a" stroke-width="2"/>
+      </svg>
     <div style="position:relative">
       <p style="margin:0;font-size:20px;font-weight:700;color:var(--ink)">Ahad, 27 Disember 2026</p>
       <p class="wht" style="margin:0 0 20px;font-size:14px">No 77, Taman Angsana, Changlun, Kedah</p>
@@ -184,18 +227,7 @@ nav svg{width:22px;height:22px}
       </a>
     </div>
     <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOIAAADgAQAAAAA2o4dxAAAE3ElEQVR42u2Zv48bRRTHP7O7YRcRaVYICarsihrR0FAc9hJR8FeglPwJF+lyt5YPpaCAPwFFok9Bibj1Xf6BCEoUzSYN16AxKGhWrP0o7Duvf6xj++5SoEzpr9/Mm/fmfd+PVUL7GnisW2/Q/wE6UEoFRAxzjsuqGw1iSqWUtyBbAJjXppUSEaiymGGV6kfAMUcixUw2h7mnm9+0VogMHEnf+AUdjQ7HoMXU6IFI4QEOCwFAHqMAqHErd5bdtBqvQbu3nwxzcsKnj49XyP6dA/vwcbbDudmulqxylQGju1WefrGIJpyArqkLTuynrycWImLgGTj+DCYGDYgu0FAMhD9K77z/q1/wBPDFbmeNYntLCpBTS1M2n+zkAUopypeHUcaoG2E7HNNTKl95brSLraK1N3IFUCuAeBYLkxWO2dMiLrHK+tPfCm9xn3S9Vm4dupZzgrn7IiKS6zyhE445MlLIQETEhItaLR/QhqZbWdLMRaiZcWw9FONenN+yo271VSQqQGWb7lwsEcbSuaqp7BIqF+oUc7YqUAbCQvfskXFYZQ8gkcGlrWIAl7W8K7vWGvGiUMu7mvc+IiK1lsKBEhIHe8A+uunBdEb4HpC3cOx18sYp/tOAKLEMHeG/MhAxUeJO5+6bAsE0A9w8myFS6DObkWVEQZ3kyh1OWPWTC1v9wh4nuf7nHciFAhIHtxe8cAWtopb4vctPjLK/cn5LJ+Ri3fkkGkQGItI3rms7ui8gY45MaFDtEVqvjdBgiwjNzTydzHb+LGZ4P9OPOCvrMizU5xZGWVhs89p39W+9jExCXsa6Z30JxaL7JizCgYgJZa2tNj937Y28eEGdOLhEz8paV6k7pVvWyTCr8mGua+jM8VXrzsupJljkutYbZUtMGMxqMxHJCQu6IsYltgOJa7JZc0U3FaEpi2wmdj8JCxlzkIjIwJKQuIYHg0v23tZHu7+6QfxEBwBnEpQqo6N7g/0yHF/I/rJQ83uvqGSatbfXkF3OR+OGrFlkM0hc4hL5PemLTfAtGhoetAGkfGghEsaz+98o83/kwzfm7azy2CtvmSCn+8PjS/Td2zkeb+UOMjz8jCz78nV0IroIOHn4wqZJTiiRsr5l1onYvfrg3v4zEgPwB2B9acmSG8RCsOzf1RFaj6ltfWIvnwSMJbrQ2e4BdFDWl1Cckr5xtEToBrzBWt6Yz0czDaftWQNVUiega/0gHaXhSKFJos71Zcn1OkeN1m6ayya1mfWFrojUiRSAb6TJ/DeXj9bsrKyk9yds9dCow1DkQbdKZ7yxcd3eVqlupLNqaukButahkZ7KhpVynHswjNq6iWtl/ta/BJNnTlkdhsXQN6RhjpIqClt6nGw1x17ZVmbltAeqo/g4idK4AyVwuqqXnBDG+rlKfnWtEClExJdwHObm6wTwrS8OO33tanpOpOL3Zjkk2upcl21Qxy6ilUopec7J90EJeIxUpC5RhwVKy3e+kUJqgDuNivFmp3kpxHIvplIx8ByPZuNxB2VGhyEObcsPIvZ2Zf6tUY96OvSK3axFA0iGavgz35qX2ftj0DG9+RmjekW3eJU+JVuZQ0WkL27KsWM6up6kg43y0e7oZNozCQK73NMBvqAsHCBFKBYmg4ziemYUG/V0c5yj3nwjeIO2rP8AoKBhAcKiWqcAAAAASUVORK5CYII=" alt="Kod QR lokasi majlis di Google Maps">
-  </section>
-
-  <section class="reveal" id="rsvp">
-    <h2>Pengesahan Kehadiran</h2>
-    <p>Mohon sahkan kehadiran anda bagi memudahkan urusan jamuan.</p>
-    <div class="btns">
-      <a class="btn" target="_blank" rel="noopener" href="https://forms.gle/y14MHt6GByZyMJjw5">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
-        Sahkan Kehadiran
-      </a>
-    </div>
-    <p class="note" style="margin-top:12px">Borang akan dibuka dalam Google Forms.</p>
+    <svg class="capy-side" viewBox="0 -14 140 114" aria-hidden="true"><use href="#capy" width="140" height="100"/><path d="M110 -12 c-8 0 -13 6 -13 12 c0 9 13 20 13 20 s13 -11 13 -20 c0 -6 -5 -12 -13 -12z" fill="#e5675f" stroke="#1a1a1a" stroke-width="2"/><circle cx="110" cy="0" r="4" fill="#fffaf2"/></svg>
   </section>
 
   <section class="reveal" id="hubungi">
@@ -205,13 +237,13 @@ nav svg{width:22px;height:22px}
 
   <section class="reveal" style="padding-bottom:150px">
     <p class="wht" style="position:relative;font-size:15px">Semoga kehadiran dan doa restu tuan/puan menyerikan majlis kami.</p>
+    <svg class="peek" viewBox="0 -14 140 114" aria-hidden="true"><use href="#capy" width="140" height="100"/><use href="#yuzu" x="96" y="-14" width="24" height="24"/></svg>
   </section>
 </main>
 
 <nav aria-label="Navigasi kad">
   <a href="#tarikh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Tarikh</a>
   <a href="#lokasi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0114 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Lokasi</a>
-  <a href="#rsvp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>RSVP</a>
   <a href="#hubungi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg>Hubungi</a>
 </nav>
 

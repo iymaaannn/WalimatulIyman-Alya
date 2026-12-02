@@ -11,7 +11,6 @@ E-kad jemputan digital untuk majlis perkahwinan **Mohd Iyman bin Sazali** & **Nu
 | **Masa** | 11.30 pagi – 5.30 petang |
 | **Tempat** | No 77, Taman Angsana, 06010 Changlun, Kedah Darul Aman |
 | **Lokasi** | [Google Maps](https://maps.app.goo.gl/DK6oqK9seEy1Ymhj7) · [Waze](https://waze.com/ul?ll=6.4130193,100.4293089&navigate=yes) |
-| **RSVP** | [Google Form](https://forms.gle/y14MHt6GByZyMJjw5) |
 
 ## Ciri-ciri e-kad
 
@@ -19,12 +18,12 @@ E-kad jemputan digital untuk majlis perkahwinan **Mohd Iyman bin Sazali** & **Nu
 - Butiran penuh majlis dan kiraan detik ke hari majlis
 - Butang **Simpan ke Kalendar** (Google Calendar)
 - Butang navigasi **Waze** dan **Google Maps**, serta kod QR lokasi
-- Butang **Sahkan Kehadiran** ke Google Form (jawapan masuk ke Google Sheet)
 - Senarai untuk dihubungi dengan butang Telefon dan WhatsApp
-- Bar menu di bawah: Tarikh, Lokasi, RSVP, Hubungi
+- Bar menu di bawah: Tarikh, Lokasi, Hubungi
+- Ilustrasi capybara comel: sepasang pengantin (bersongkok & berbunga) di muka depan, seekor dengan pin lokasi, dan seekor dengan buah oren di penutup kad
 - Font: Poppins, dan Mrs Saint Delafield untuk nama di muka depan
 
-Semua gambar (latar kraft, bunga, kod QR) sudah dimasukkan dalam `index.html`, jadi tiada fail lain diperlukan.
+Semua gambar (latar kraft, bunga, kod QR, capybara) sudah dimasukkan dalam `index.html`, jadi tiada fail lain diperlukan.
 
 ## Cara pasang di GitHub Pages
 
